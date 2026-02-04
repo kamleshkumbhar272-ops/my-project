@@ -1,10 +1,264 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Test Project</title>
+    <meta charset="UTF-8">
+    <title>Big HTML Test Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- INTERNAL CSS -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background: #0d6efd;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #222;
+            padding: 10px;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #0d6efd;
+        }
+
+        section {
+            padding: 40px;
+            border-bottom: 1px solid #ddd;
+            background: white;
+        }
+
+        h2 {
+            color: #0d6efd;
+        }
+
+        .box {
+            background: #e9ecef;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #aaa;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background: #0d6efd;
+            color: white;
+        }
+
+        form {
+            max-width: 600px;
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        input, select, textarea, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        button {
+            background: #0d6efd;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #084298;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+    </style>
 </head>
+
 <body>
-  <h1>Hello Git & GitHub 🚀</h1>
-  <p>This is my first test project.</p>
+
+<header>
+    <h1>🚀 BIG HTML TEST PAGE</h1>
+    <p>Used for Apache / Nginx / EC2 / Docker Testing</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#content">Content</a>
+    <a href="#table">Table</a>
+    <a href="#form">Form</a>
+    <a href="#cards">Cards</a>
+    <a href="#script">Script</a>
+</nav>
+
+<section id="about">
+    <h2>About This Page</h2>
+    <p>
+        This is a very large HTML page created for testing web servers,
+        CI/CD pipelines, Docker containers, load balancers, and styling.
+    </p>
+
+    <div class="box">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    </div>
+
+    <div class="box">
+        <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    </div>
+</section>
+
+<section id="content">
+    <h2>Large Text Content</h2>
+
+    <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+        Vestibulum rhoncus est at ligula facilisis, at tincidunt ipsum porta.
+        Curabitur nec lorem at elit fermentum tincidunt.
+    </p>
+
+    <p>
+        Repeated content for testing scrolling:
+    </p>
+
+    <ul>
+        <li>HTML Test Item 1</li>
+        <li>HTML Test Item 2</li>
+        <li>HTML Test Item 3</li>
+        <li>HTML Test Item 4</li>
+        <li>HTML Test Item 6</li>
+        <li>HTML Test Item 7</li>
+        <li>HTML Test Item 8</li>
+        <li>HTML Test Item 9</li>
+        <li>HTML Test Item 10</li>
+    </ul>
+</section>
+
+<section id="table">
+    <h2>Big Table</h2>
+            <th>ID</th>
+            <th>Name</th>
+        </tr>
+
+        <tr><td>1</td><td>Kamlesh</td><td>DevOps</td><td>Active</td><td>India</td></tr>
+        <tr><td>2</td><td>John</td><td>Developer</td><td>Active</td><td>USA</td></tr>
+        <tr><td>3</td><td>Sara</td><td>Tester</td><td>Inactive</td><td>UK</td></tr>
+        <tr><td>4</td><td>Akira</td><td>Cloud Eng</td><td>Active</td><td>Japan</td></tr>
+
+<section id="form">
+    <h2>Test Form</h2>
+
+    <form>
+        <label>Name</label>
+        <input type="text" placeholder="Enter name">
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter email">
+
+        <label>Password</label>
+        <input type="password">
+
+        <label>Role</label>
+        <select>
+            <option>DevOps</option>
+            <option>Developer</option>
+            <option>Tester</option>
+            <option>Cloud Engineer</option>
+        </select>
+
+        <label>Message</label>
+        <textarea rows="4"></textarea>
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<section id="cards">
+    <h2>Grid Cards</h2>
+
+    <div class="grid">
+        <div class="card">Card 1 - HTML</div>
+        <div class="card">Card 2 - CSS</div>
+        <div class="card">Card 3 - JavaScript</div>
+        <div class="card">Card 4 - Docker</div>
+        <div class="card">Card 5 - Jenkins</div>
+        <div class="card">Card 6 - Kubernetes</div>
+    </div>
+</section>
+
+<section id="script">
+    <h2>JavaScript Test</h2>
+
+    <button onclick="showMessage()">Click Me</button>
+    <p id="output"></p>
+
+    <script>
+        function showMessage() {
+            document.getElementById("output").innerHTML =
+                "✅ JavaScript is working successfully!";
+        }
+    </script>
+</section>
+
+<footer>
+    <p>© 2026 Big HTML Test Page | DevOps Practice</p>
+</footer>
+
 </body>
 </html>
+        <tr><td>5</td><td>Maria</td><td>Analyst</td><td>Active</td><td>Spain</td></tr>
+    </table>
+</section>
+            <th>Role</th>
+            <th>Status</th>
+            <th>Country</th>
+
+    <table>
+        <tr>
+
